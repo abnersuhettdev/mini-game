@@ -13,8 +13,10 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     color: 'white',
     borderWidth: 2,
+
     borderColor: 'white',
     borderRadius: 8,
     padding: 12,
+    maxWidth: '80%',
   },
 });

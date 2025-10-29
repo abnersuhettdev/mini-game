@@ -5,8 +5,8 @@ import StartGameScreen from '@/screens/StartGameScreen';
 import { useFonts } from 'expo-font';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useState } from 'react';
-import { ImageBackground, StyleSheet } from 'react-native';
-import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+import { ImageBackground, StatusBar, StyleSheet } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 export default function App() {
   const [userNumber, setUserNumber] = useState<number>();
@@ -60,7 +60,8 @@ export default function App() {
   // }, []);
 
   return (
-    <SafeAreaProvider>
+    <>
+      <StatusBar barStyle={'light-content'} />
       <LinearGradient
         colors={[Colors.primary700, Colors.secondary500]}
         style={styles.rootScreen}
@@ -74,7 +75,7 @@ export default function App() {
           <SafeAreaView style={styles.rootScreen}>{screen}</SafeAreaView>
         </ImageBackground>
       </LinearGradient>
-    </SafeAreaProvider>
+    </>
   );
 }
 
